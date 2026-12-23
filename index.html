@@ -4,6 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta name="theme-color" content="#d4af37">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-identity.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/icon-identity-512.png">
+  <link rel="shortcut icon" href="assets/favicon-identity.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 
   <!-- ============================================================
        PRIMARY SEO META TAGS
@@ -103,7 +107,7 @@
         "isPartOf": { "@id": "https://isaac.kiastartupconsult.com/#website" },
         "about": { "@id": "https://isaac.kiastartupconsult.com/#person" },
         "mainEntity": { "@id": "https://isaac.kiastartupconsult.com/#person" },
-        "dateModified": "2026-11-22",
+        "dateModified": "2026-12-23",
         "inLanguage": "en-US"
       },
       {
@@ -152,6 +156,8 @@
           "GDAI 2025 & 2026 Global Speaker — Global Data & AI Virtual Tech Conference"
         ],
         "knowsAbout": [
+          "Ghana Investment Promotion Authority Act, 2026 (Act 1173)",
+          "Foreign Market Entry Ghana",
           "Economic Systems Design",
           "Agentic AI & Human Leadership",
           "Startup Acceleration",
@@ -170,8 +176,8 @@
           "addressCountry": "GH",
           "addressRegion": "Greater Accra"
         },
-        "email": "isaacagyakoomson@yahoo.com",
-        "telephone": "+233241332246",
+        "email": "isaacagyakoomson@kiastartupconsult.com",
+        "telephone": ["+233241332246", "+447859215186"],
         "nationality": {
           "@type": "Country",
           "name": "Ghana"
@@ -305,7 +311,7 @@
             "name": "How can I contact Isaac Agya Koomson for advisory services?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can reach Isaac Agya Koomson via email at isaacagyakoomson@yahoo.com, through his LinkedIn profile at https://www.linkedin.com/in/isaac-agya-koomson/, or via WhatsApp for advisory inquiries."
+              "text": "You can reach Isaac Agya Koomson via email at isaacagyakoomson@kiastartupconsult.com or info@kiastartupconsult.com, through his LinkedIn profile at https://www.linkedin.com/in/isaac-agya-koomson/, or directly by phone/WhatsApp on +233 24 133 2246 (Ghana) and +44 7859 215186 (UK)."
             }
           },
           {
@@ -613,29 +619,33 @@
     }
 
     .brand-monogram {
-      width: 40px;
-      height: 40px;
-      border: 1px solid var(--gold-border);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold-primary);
       display: flex;
       align-items: center;
       justify-content: center;
       position: relative;
-      background: radial-gradient(circle, rgba(212,175,55,0.12) 0%, transparent 80%);
+      overflow: hidden;
+      flex-shrink: 0;
+      background: var(--bg-surface-2);
+      box-shadow: 0 0 14px rgba(212, 175, 55, 0.22);
       transition: var(--transition-smooth);
     }
 
-    .brand-monogram span {
-      font-family: var(--font-display);
-      font-size: 0.82rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      color: var(--gold-200);
+    .brand-monogram img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      display: block;
     }
 
     .brand-mark:hover .brand-monogram {
-      border-color: var(--gold-primary);
-      box-shadow: 0 0 20px rgba(212, 175, 55, 0.35);
-      transform: rotate(4deg);
+      border-color: var(--gold-200);
+      box-shadow: 0 0 22px rgba(212, 175, 55, 0.48);
+      transform: scale(1.06);
     }
 
     .nav-links {
@@ -2797,6 +2807,379 @@
       margin-left: 3px;
     }
 
+    /* -------------------------------------------------------------
+       LEAD CAPTURE, MARKET ENTRY & BOOKING FLOW (GIPA ACT 1173)
+       ------------------------------------------------------------- */
+    .hero-positioning-box {
+      margin-top: 1.5rem;
+      padding: 1.15rem 1.35rem;
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.08) 0%, rgba(14, 14, 18, 0.72) 100%);
+      border: 1px solid var(--gold-border);
+      border-left: 3px solid var(--gold-primary);
+      border-radius: var(--radius-sm);
+      max-width: 650px;
+    }
+
+    .hero-positioning-headline {
+      font-family: var(--font-serif);
+      font-size: clamp(1.45rem, 2.3vw, 1.95rem);
+      font-weight: 600;
+      color: var(--gold-100);
+      line-height: 1.18;
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-positioning-sub {
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: var(--text-creme);
+    }
+
+    .hero-trust-strip {
+      margin-top: 1.5rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.76rem;
+      letter-spacing: 0.06em;
+      color: var(--gold-200);
+      line-height: 1.7;
+    }
+
+    .hero-trust-strip .dot-sep {
+      color: var(--gold-primary);
+      margin: 0 0.45rem;
+      opacity: 0.75;
+    }
+
+    .hero-desk-contacts {
+      margin-top: 0.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.15rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .hero-desk-contacts a {
+      color: var(--text-creme);
+      font-weight: 500;
+    }
+
+    .hero-desk-contacts a:hover {
+      color: var(--gold-200);
+    }
+
+    /* Why Work With Us (3-Column Institutional Cards) */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+      margin-top: 2.75rem;
+    }
+
+    .why-us-card {
+      background: linear-gradient(180deg, rgba(18, 18, 24, 0.9) 0%, rgba(10, 10, 14, 0.95) 100%);
+      border: 1px solid var(--border-card);
+      border-top: 2px solid var(--gold-primary);
+      border-radius: var(--radius-sm);
+      padding: 2rem 1.75rem;
+      transition: var(--transition-smooth);
+    }
+
+    .why-us-card:hover {
+      border-color: var(--gold-border-hover);
+      transform: translateY(-4px);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65), 0 0 24px rgba(212, 175, 55, 0.08);
+    }
+
+    .why-us-num {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      letter-spacing: 0.2em;
+      color: var(--gold-primary);
+      margin-bottom: 0.85rem;
+      display: block;
+    }
+
+    .why-us-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 500;
+      color: var(--text-white);
+      margin-bottom: 0.75rem;
+    }
+
+    .why-us-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* Checklist Lead Magnet Section */
+    .checklist-section {
+      background: radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.09) 0%, transparent 55%),
+                  linear-gradient(180deg, var(--bg-surface-1) 0%, var(--bg-void) 100%);
+    }
+
+    .checklist-shell {
+      background: rgba(14, 14, 19, 0.92);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-md);
+      padding: clamp(2rem, 4vw, 3.25rem);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .checklist-shell::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--gold-gradient);
+    }
+
+    .checklist-header {
+      max-width: 780px;
+      margin-bottom: 2rem;
+    }
+
+    .checklist-inline-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      align-items: end;
+    }
+
+    .checklist-inline-grid .form-group-field {
+      margin-bottom: 0;
+    }
+
+    .lead-submit-row {
+      margin-top: 1.35rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .lead-privacy-note {
+      font-size: 0.78rem;
+      color: var(--text-dim);
+    }
+
+    .lead-form-error {
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      background: rgba(127, 29, 29, 0.25);
+      color: #fecaca;
+      font-size: 0.86rem;
+      display: none;
+    }
+
+    .lead-form-error.visible {
+      display: block;
+    }
+
+    .lead-confirmation-card {
+      display: none;
+      padding: 2rem;
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      background: rgba(6, 78, 59, 0.2);
+      border-radius: var(--radius-sm);
+      gap: 1rem;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .lead-confirmation-card.visible {
+      display: flex;
+    }
+
+    .lead-confirmation-card h4 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      color: var(--text-white);
+    }
+
+    .lead-confirmation-card p {
+      color: var(--text-creme);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .field-invalid {
+      border-color: #ef4444 !important;
+      box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2) !important;
+    }
+
+    .btn-loading {
+      opacity: 0.78;
+      pointer-events: none;
+    }
+
+    /* Strategy Call / Qualification Section Tabs */
+    .booking-tabs {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1.75rem;
+      padding: 4px;
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+    }
+
+    .booking-tab-btn {
+      flex: 1;
+      padding: 0.7rem 0.9rem;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+      color: var(--text-muted);
+      border-radius: var(--radius-sm);
+      transition: var(--transition-smooth);
+    }
+
+    .booking-tab-btn.active {
+      background: var(--gold-gradient);
+      color: #040405;
+    }
+
+    .booking-tab-panel {
+      display: none;
+    }
+
+    .booking-tab-panel.active {
+      display: block;
+    }
+
+    .calendar-embed-box {
+      border: 1px dashed var(--gold-border);
+      background: var(--bg-surface-2);
+      border-radius: var(--radius-sm);
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+
+    .calendar-embed-box h4 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: var(--text-white);
+      margin-bottom: 0.65rem;
+    }
+
+    .calendar-embed-box p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .form-two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .form-group-field input:focus-visible,
+    .form-group-field select:focus-visible,
+    .form-group-field textarea:focus-visible,
+    .btn-gold-solid:focus-visible,
+    .btn-gold-outline:focus-visible,
+    .booking-tab-btn:focus-visible,
+    .sticky-call-btn:focus-visible {
+      outline: 2px solid var(--gold-200);
+      outline-offset: 2px;
+    }
+
+    /* Sticky Bottom-Right Conversion CTA Stack */
+    .sticky-cta-stack {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 900;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sticky-cta-stack .floating-vip-action {
+      position: static;
+      bottom: auto;
+      right: auto;
+    }
+
+    .sticky-call-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      background: var(--gold-gradient);
+      color: #040405;
+      border-radius: var(--radius-pill);
+      font-size: 0.74rem;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      font-weight: 800;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7), 0 0 22px rgba(212, 175, 55, 0.3);
+      transition: var(--transition-smooth);
+      opacity: 0;
+      transform: translateY(14px);
+      pointer-events: none;
+    }
+
+    .sticky-call-btn.visible {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .sticky-call-btn:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 14px 36px rgba(212, 175, 55, 0.45);
+    }
+
+    @media (max-width: 1024px) {
+      .why-us-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .checklist-inline-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .checklist-inline-grid,
+      .form-two-col {
+        grid-template-columns: 1fr;
+      }
+
+      .sticky-cta-stack {
+        bottom: max(1rem, env(safe-area-inset-bottom, 1rem));
+        right: 1rem;
+        left: 1rem;
+        justify-content: flex-end;
+      }
+
+      .sticky-call-btn {
+        padding: 12px 16px;
+        font-size: 0.7rem;
+      }
+
+      .booking-tabs {
+        flex-direction: column;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -2810,7 +3193,7 @@
     <div class="container nav-inner">
       <a href="#top" class="brand-mark" aria-label="Isaac Agya Koomson Portfolio Home">
         <div class="brand-monogram">
-          <span>KIA</span>
+          <img src="assets/portrait-main.jpg" alt="Isaac Agya Koomson" width="42" height="42">
         </div>
         <div>
           <span>ISAAC AGYA KOOMSON</span>
@@ -2830,8 +3213,8 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="#advisory" class="btn-gold-outline">
-          <span>Book Advisory</span>
+        <a href="#book-call" class="btn-gold-outline" data-track="booking_link_click" data-track-location="nav">
+          <span>Book a Strategy Call</span>
         </a>
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
           <span></span>
@@ -2853,10 +3236,11 @@
       <li><a href="#keynotes" class="mobile-link">05 / Keynotes & Media</a></li>
       <li><a href="#endorsements" class="mobile-link">06 / Endorsements</a></li>
       <li><a href="#credentials" class="mobile-link">07 / Honors & Awards</a></li>
-      <li><a href="#advisory" class="mobile-link">08 / Direct Advisory</a></li>
+      <li><a href="#checklist-lead" class="mobile-link">Free 2027 Setup Checklist</a></li>
+      <li><a href="#book-call" class="mobile-link">08 / Book a Strategy Call</a></li>
     </ul>
     <div style="margin-top: 3rem; display: flex; gap: 1rem;">
-      <a href="https://wa.me/233241332246?text=Hello%20Isaac%2C%20I%20would%20like%20to%20schedule%20an%20executive%20consultation." class="btn-gold-solid" style="flex: 1; justify-content: center;">WhatsApp VIP Line</a>
+      <a href="https://wa.me/233241332246?text=Hello%20Isaac%2C%20I%20would%20like%20to%20schedule%20a%20Zero-Guesswork%20Strategy%20Call%20for%20Ghana%20market%20entry." class="btn-gold-solid" data-track="whatsapp_click" data-track-location="mobile_drawer" style="flex: 1; justify-content: center;">WhatsApp Desk (+233)</a>
     </div>
   </div>
 
@@ -2882,9 +3266,39 @@
             <span class="mandate-phrase">"Translating bold vision into bankable economic reality."</span>
           </div>
 
+          <div class="hero-positioning-box reveal-elem stagger-2">
+            <h2 class="hero-positioning-headline">Launch in Ghana With Zero Guesswork.</h2>
+            <p class="hero-positioning-sub">
+              End-to-end market entry and compliance for foreign investors &amp; diaspora founders — Act 992 · ORC · GIPA (Act 1173) · GRA · Sector Licensing · Full Operational Compliance.
+            </p>
+          </div>
+
           <p class="hero-narrative reveal-elem stagger-2">
-            Founder of <strong>KIA–Start Up Consult Ltd</strong> and <strong>Civitas Estate</strong>, Co-Founder of <strong>Agrivora</strong>, Team Lead of <strong>HopeFusion Africa</strong>, and international delegate at the <strong>IMF / World Bank</strong> and <strong>UN FfD4</strong>. Designing scalable frameworks for SME acceleration, space-enabled AgriTech, AI-driven enterprise transformation, and youth employment systems across emerging markets.
+            Founder of <strong>KIA–Start Up Consult Ltd</strong> and <strong>Civitas Estate</strong>, Co-Founder of <strong>Agrivora</strong>, Team Lead of <strong>HopeFusion Africa</strong>, and international delegate at the <strong>IMF / World Bank</strong> and <strong>UN FfD4</strong>. Structuring bankable market entry, compliance under the <strong>Ghana Investment Promotion Authority Act, 2026 (Act 1173)</strong>, and enterprise growth across emerging markets.
           </p>
+
+          <!-- Hero Action Cluster -->
+          <div class="hero-cta-cluster reveal-elem stagger-3">
+            <a href="#book-call" class="btn-gold-solid" data-track="booking_link_click" data-track-location="hero">
+              <span>Book a Strategy Call →</span>
+            </a>
+            <a href="#checklist-lead" class="btn-gold-outline" data-track="checklist_cta_click" data-track-location="hero">
+              <span>Download Free 2027 Setup Checklist</span>
+            </a>
+            <a href="assets/isaac-agya-koomson-resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-editorial-link">
+              <span>Executive Dossier (CV) ↗</span>
+            </a>
+          </div>
+
+          <!-- Clean Hero Trust Strip -->
+          <div class="hero-trust-strip reveal-elem stagger-4" aria-label="Credentials and reach">
+            IMF, World Bank &amp; UN FfD4 Delegate<span class="dot-sep">•</span>ForbesBLK<span class="dot-sep">•</span>YALI Network<span class="dot-sep">•</span>44K+ LinkedIn Followers<span class="dot-sep">•</span>10M+ Annual Reach
+          </div>
+
+          <div class="hero-desk-contacts reveal-elem stagger-4">
+            <span>Direct Desks: <a href="tel:+233241332246">+233 24 133 2246</a> (Ghana) | <a href="tel:+447859215186">+44 7859 215186</a> (UK)</span>
+            <span>Email: <a href="mailto:isaacagyakoomson@kiastartupconsult.com">isaacagyakoomson@kiastartupconsult.com</a> · <a href="mailto:info@kiastartupconsult.com">info@kiastartupconsult.com</a></span>
+          </div>
 
           <!-- Executive Statistics Bar (Dynamic Telemetry Counters) -->
           <div class="hero-stats-row reveal-elem stagger-3">
@@ -2893,30 +3307,13 @@
               <div class="stat-label">Startups &amp; SMEs Mentored to Scale</div>
             </div>
             <div class="stat-item">
-              <div class="stat-num" data-target="43" data-suffix="K+">43<span>K+</span></div>
+              <div class="stat-num" data-target="44" data-suffix="K+">44<span>K+</span></div>
               <div class="stat-label">Global Followers on LinkedIn</div>
             </div>
             <div class="stat-item">
-              <div class="stat-num" data-target="10" data-suffix="%">10<span>%</span></div>
-              <div class="stat-label">African Youth Joblessness Target by 2030</div>
+              <div class="stat-num" data-target="10" data-suffix="M+">10<span>M+</span></div>
+              <div class="stat-label">Annual Organic Executive Reach</div>
             </div>
-          </div>
-
-          <!-- Hero Action Cluster -->
-          <div class="hero-cta-cluster reveal-elem stagger-4">
-            <a href="#advisory" class="btn-gold-solid">
-              <span>Initiate Consultation</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-            <a href="assets/isaac-agya-koomson-resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-editorial-link">
-              <span>Executive Dossier (CV) ↗</span>
-            </a>
-            <a href="#ventures" class="btn-editorial-link">
-              <span>View Ventures ↓</span>
-            </a>
           </div>
         </div>
 
@@ -3067,6 +3464,96 @@
     </section>
 
     <!-- =========================================================
+         WHY WORK WITH US — 3-COLUMN INSTITUTIONAL ADVANTAGE
+         ========================================================= -->
+    <section id="why-us" class="section" style="padding-top: clamp(4rem, 7vw, 6.5rem); padding-bottom: clamp(4rem, 7vw, 6.5rem);">
+      <div class="container">
+        <div class="eyebrow reveal-elem">Ghana Market Entry &amp; Compliance</div>
+        <h2 class="section-title reveal-elem">WHY GLOBAL FOUNDERS<br><em>WORK WITH US.</em></h2>
+        <div class="why-us-grid">
+          <article class="why-us-card reveal-elem">
+            <span class="why-us-num">01 / ACCOUNTABILITY</span>
+            <h3>Single Point of Execution</h3>
+            <p>Act 992, ORC, GIPA (Act 1173), GRA &amp; sector permits under one accountable team in Accra.</p>
+          </article>
+          <article class="why-us-card reveal-elem stagger-1">
+            <span class="why-us-num">02 / STATUTORY PRECISION</span>
+            <h3>Current Law, Zero Guesswork</h3>
+            <p>Structured strictly under Ghana's updated Ghana Investment Promotion Authority Act, 2026 (Act 1173), including capital, TTA, expatriate quota &amp; annual renewal compliance.</p>
+          </article>
+          <article class="why-us-card reveal-elem stagger-2">
+            <span class="why-us-num">03 / CROSS-BORDER DESK</span>
+            <h3>Built for Global Founders</h3>
+            <p>Clear milestones, transparent updates, and Ghana (+233) + UK (+44) desk accessibility.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LEAD MAGNET — 2027 FOREIGNER'S GHANA BUSINESS SETUP CHECKLIST
+         ========================================================= -->
+    <section id="checklist-lead" class="section checklist-section" style="padding-top: clamp(3.5rem, 6vw, 5.5rem); padding-bottom: clamp(3.5rem, 6vw, 5.5rem);">
+      <div class="container">
+        <div class="checklist-shell reveal-elem">
+          <div class="checklist-header">
+            <div class="eyebrow" style="margin-bottom: 0.9rem;">Free Executive Resource</div>
+            <h2 class="section-title" style="font-size: clamp(1.9rem, 3.6vw, 3rem); margin-bottom: 0.9rem;">
+              Free Download: The 2027 Foreigner's <em>Ghana Business Setup Checklist</em>
+            </h2>
+            <p class="lead-paragraph" style="font-size: 1rem;">
+              Get our 1-page step-by-step sequence covering Pre-Incorporation, Act 992 &amp; ORC, the new GIPA (Act 1173), GRA tax setup, sector permits, and ongoing compliance.
+            </p>
+          </div>
+
+          <form id="checklistForm" novalidate>
+            <div class="checklist-inline-grid">
+              <div class="form-group-field">
+                <label for="clName">Full Name *</label>
+                <input type="text" id="clName" name="fullName" placeholder="e.g. Sarah Boateng" required autocomplete="name">
+              </div>
+              <div class="form-group-field">
+                <label for="clEmail">Work Email *</label>
+                <input type="email" id="clEmail" name="workEmail" placeholder="name@company.com" required autocomplete="email">
+              </div>
+              <div class="form-group-field">
+                <label for="clCountry">Country / Location *</label>
+                <input type="text" id="clCountry" name="country" placeholder="e.g. United Kingdom" required autocomplete="country-name">
+              </div>
+              <div class="form-group-field">
+                <label for="clStatus">Business Status *</label>
+                <select id="clStatus" name="businessStatus" required>
+                  <option value="" disabled selected>Select current stage</option>
+                  <option value="Planning to launch from scratch">Planning to launch from scratch</option>
+                  <option value="Already started / stalled setup">Already started / stalled setup</option>
+                  <option value="Existing company needing compliance support">Existing company needing compliance support</option>
+                  <option value="Exploring investment options">Exploring investment options</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="lead-submit-row">
+              <button type="submit" class="btn-gold-solid" id="checklistSubmitBtn">
+                <span>Send Me the Checklist →</span>
+              </button>
+              <span class="lead-privacy-note">Direct delivery to your inbox. No spam. Unsubscribe anytime.</span>
+            </div>
+
+            <div class="lead-form-error" id="checklistError" role="alert" aria-live="polite"></div>
+          </form>
+
+          <div class="lead-confirmation-card" id="checklistSuccess" role="status" aria-live="polite">
+            <h4>Check your email — your 2027 Ghana Setup Checklist is on the way.</h4>
+            <p>Ready to map out your exact sector requirements under Act 992, ORC, GIPA (Act 1173), and GRA?</p>
+            <a href="#book-call" class="btn-gold-solid" data-track="booking_link_click" data-track-location="checklist_confirmation">
+              <span>Book a Strategy Call →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
          01 / THE VISION & STRATEGIC MANIFESTO
          ========================================================= -->
     <section id="vision" class="section">
@@ -3083,18 +3570,18 @@
         <div class="dual-narrative-grid">
           <div class="narrative-col reveal-elem stagger-1">
             <p>
-              Isaac’s work operates at the exact intersection where <strong>development policy meets marketplace execution</strong>. Having witnessed first-hand the friction points faced by emerging enterprises in Ghana and across Africa, his advisory practice is built on removing the barriers between ideation, bankable structuring, and sustainable operational growth.
+              My work sits where <strong>development policy meets real-world business</strong>. After years of working directly with founders across Ghana and Africa, I focus on clearing the practical hurdles between a good idea, proper legal and financial structure, and a company that actually grows.
             </p>
             <p>
-              Rather than treating entrepreneurship as an isolated survival mechanism, Isaac engineers <strong>collaborative ecosystem infrastructure</strong>. His methodologies connect founders to patient capital, corporate value chains, and contemporary AI tooling that magnifies output.
+              Entrepreneurship shouldn't feel like going it alone. We build practical support systems that connect founders with investors, corporate buyers, and straightforward AI tools that help small teams get more done.
             </p>
           </div>
           <div class="narrative-col reveal-elem stagger-2">
             <p>
-              From participating in high-level multilateral forums—such as the <strong>IMF / World Bank Spring Meetings</strong> and the <strong>UN Financing for Development Conference in Seville</strong>—to running intensive 1-on-1 strategy sessions with SME founders in Accra, Isaac brings a dual lens: macro-policy fluency combined with granular business acumen.
+              From policy tables at the <strong>IMF / World Bank Spring Meetings</strong> and the <strong>UN Financing for Development Conference in Seville</strong> to 1-on-1 strategy calls with founders in Accra, I bring two things together: big-picture policy perspective and hands-on business execution.
             </p>
             <p>
-              His commitment is measurable: spearheading pan-African initiatives designed to accelerate enterprise resilience and contribute directly to a <strong>10% reduction in youth unemployment across Africa by 2030</strong>.
+              The goal is simple and measurable: help build stronger African businesses that last — and play a direct part in cutting <strong>youth unemployment across Africa by 10% by 2030</strong>.
             </p>
           </div>
         </div>
@@ -3121,7 +3608,7 @@
             </div>
             <div class="pillar-body">
               <h3>BUILD</h3>
-              <p>Structuring ventures, business models, legal scaffolding, and operating systems capable of moving far beyond the vulnerable startup phase.</p>
+              <p>Helping founders build solid business models, legal structures, and day-to-day systems that hold up well past the startup stage.</p>
             </div>
             <div class="pillar-footer-tag">Enterprise Foundation</div>
           </article>
@@ -3134,7 +3621,7 @@
             </div>
             <div class="pillar-body">
               <h3>ENABLE</h3>
-              <p>Equipping founders and emerging business leaders with rigorous financial modeling, investment readiness, and execution discipline.</p>
+              <p>Equipping founders and leadership teams with clear financial modeling, investor readiness, and the discipline to execute.</p>
             </div>
             <div class="pillar-footer-tag">Human Capital</div>
           </article>
@@ -3147,7 +3634,7 @@
             </div>
             <div class="pillar-body">
               <h3>INNOVATE</h3>
-              <p>Demystifying and embedding Generative AI, predictive analytics, and digital workflows directly into everyday SME operations.</p>
+              <p>Putting AI, data, and practical digital tools to work inside everyday SME operations — without the jargon.</p>
             </div>
             <div class="pillar-footer-tag">Technology Leap</div>
           </article>
@@ -3160,7 +3647,7 @@
             </div>
             <div class="pillar-body">
               <h3>CONNECT</h3>
-              <p>Architecting multi-stakeholder conduits bridging grassroots innovators with angel syndicates, institutional capital, and diplomatic missions.</p>
+              <p>Building real bridges between local founders, angel investors, development finance, and international partners.</p>
             </div>
             <div class="pillar-footer-tag">Network Density</div>
           </article>
@@ -3173,7 +3660,7 @@
             </div>
             <div class="pillar-body">
               <h3>SUSTAIN</h3>
-              <p>Pioneering climate-smart enterprise, circular supply chains, and green infrastructure aligned with the United Nations SDGs.</p>
+              <p>Supporting climate-smart businesses, circular supply chains, and green infrastructure aligned with the UN SDGs.</p>
             </div>
             <div class="pillar-footer-tag">Resilient Systems</div>
           </article>
@@ -3186,7 +3673,7 @@
             </div>
             <div class="pillar-body">
               <h3>IMPACT</h3>
-              <p>Auditing and prioritizing tangible outcomes: verified job creation, revenue retention, community resilience, and continental equity.</p>
+              <p>Focusing on what actually counts: real jobs created, businesses that stay profitable, and communities that grow stronger.</p>
             </div>
             <div class="pillar-footer-tag">Tangible Legacy</div>
           </article>
@@ -3220,7 +3707,7 @@
                   <span class="venture-role-badge">Founder & Chief Executive Officer</span>
                 </div>
                 <p class="venture-body-text">
-                  A premier enterprise acceleration and innovation consultancy that serves startups, high-growth SMEs, and development agencies. Providing end-to-end strategic advisory in financial architecture, digital marketing, AI operational integration, fundraising readiness, and global market entry.
+                  An enterprise acceleration and market-entry consultancy in Accra serving startups, growing SMEs, foreign investors, and development agencies — from Act 992, ORC, and GIPA (Act 1173) compliance to financial strategy, AI adoption, and fundraising readiness.
                 </p>
 
                 <div class="venture-metrics-row">
@@ -3638,20 +4125,20 @@
           <!-- Keynote 3: DataGlobal Hub -->
           <article class="keynote-card reveal-elem stagger-2">
             <div class="keynote-thumb" data-lightbox="assets/promo-35k-followers.jpg">
-              <img src="assets/promo-35k-followers.jpg" alt="DataGlobal Hub and LinkedIn 43K+ Growth Feature" loading="lazy">
+              <img src="assets/promo-35k-followers.jpg" alt="DataGlobal Hub and LinkedIn 44K+ Growth Feature" loading="lazy">
               <span class="keynote-badge-tag">Thought Leadership</span>
             </div>
             <div class="keynote-body">
               <div>
                 <div class="keynote-meta">DataGlobal Hub Elite Fellow</div>
-                <h4>Reskilling for the Generative AI Era & Digital Growth</h4>
-                <p>Sharing actionable frameworks that built a 43,000+ follower professional community on LinkedIn with over <strong>7.5 Million impressions</strong> (+907% growth YoY) across emerging markets — positioning African thought leadership at the global frontier.</p>
+                <h4>Reskilling for the Generative AI Era &amp; Digital Growth</h4>
+                <p>Sharing practical playbooks that grew a 44,000+ follower community on LinkedIn with over <strong>10M+ annual reach</strong> across emerging markets — putting African business and policy insights in front of global decision-makers.</p>
               </div>
               <div class="keynote-footer-action">
                 <a href="https://www.linkedin.com/in/isaac-agya-koomson/" target="_blank" rel="noopener noreferrer" class="keynote-action-btn">
                   Read on LinkedIn ↗
                 </a>
-                <span style="font-size: 0.7rem; color: var(--gold-primary);">7.5M+ Impressions</span>
+                <span style="font-size: 0.7rem; color: var(--gold-primary);">10M+ Annual Reach</span>
               </div>
             </div>
           </article>
@@ -3877,25 +4364,26 @@
     </section>
 
     <!-- =========================================================
-         08 / DIRECT EXECUTIVE ADVISORY & ENGAGEMENT
+         08 / STRATEGY CALL, QUALIFICATION & MARKET ENTRY BOOKING
          ========================================================= -->
-    <section id="advisory" class="section contact-executive-section">
+    <section id="book-call" class="section contact-executive-section">
+      <span id="advisory" style="position:relative;top:-80px;display:block;height:0;overflow:hidden;" aria-hidden="true"></span>
       <div class="container">
-        <div class="eyebrow reveal-elem">08 / Strategic Collaboration</div>
-        
+        <div class="eyebrow reveal-elem">08 / Zero-Guesswork Strategy Call</div>
+
         <div class="contact-grid">
-          
+
           <!-- Contact Left Info & Channels -->
           <div class="contact-info-column reveal-elem">
-            <h2 class="section-title">WHAT ARE WE<br><em>BUILDING TOGETHER?</em></h2>
+            <h2 class="section-title">Ready to Establish or Regularize Your Business in <em>Ghana?</em></h2>
             <p class="lead-paragraph" style="margin-bottom: 2rem;">
-              Whether you are an institution designing an enterprise support program, an investor seeking bankable ventures in Africa, an event organizer securing a keynote speaker, or a founder scaling a company—the conversation begins with the problem.
+              One accountable partner from incorporation to full operational readiness. Book a focused Zero-Guesswork Strategy Call to map your exact registration, GIPA (Act 1173), GRA &amp; sector-licensing roadmap.
             </p>
 
             <div class="contact-channels-stack">
-              
+
               <!-- Direct WhatsApp Line -->
-              <a href="https://wa.me/233241332246?text=Hello%20Isaac%2C%20I%20would%20like%20to%20schedule%20an%20executive%20consultation." class="channel-action-card" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/233241332246?text=Hello%20Isaac%2C%20I%20would%20like%20to%20book%20a%20Zero-Guesswork%20Strategy%20Call%20to%20establish%20or%20regularize%20a%20business%20in%20Ghana." class="channel-action-card" target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-location="book_call_section">
                 <div class="channel-info-left">
                   <div class="channel-icon-disc">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -3903,15 +4391,30 @@
                     </svg>
                   </div>
                   <div class="channel-text-body">
-                    <h4>Direct WhatsApp VIP Line</h4>
-                    <p>+233 24 133 2246 · Immediate Response</p>
+                    <h4>Direct WhatsApp Desk (High-Intent Leads)</h4>
+                    <p>+233 24 133 2246 (Ghana) · Fast Response</p>
                   </div>
                 </div>
                 <div class="channel-arrow-right">→</div>
               </a>
 
-              <!-- Executive Email -->
-              <a href="mailto:isaacagyakoomson@yahoo.com?subject=Strategic%20Advisory%20Inquiry%20via%20Portfolio" class="channel-action-card">
+              <!-- UK & Ghana Phone Desks -->
+              <div class="channel-action-card" style="cursor: default;">
+                <div class="channel-info-left">
+                  <div class="channel-icon-disc">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </div>
+                  <div class="channel-text-body">
+                    <h4>Direct Contact Numbers</h4>
+                    <p><a href="tel:+233241332246" style="color:var(--text-creme);">+233 24 133 2246 (Ghana)</a> &nbsp;|&nbsp; <a href="tel:+447859215186" style="color:var(--text-creme);">+44 7859 215186 (UK)</a></p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Executive Emails -->
+              <a href="mailto:isaacagyakoomson@kiastartupconsult.com?subject=Ghana%20Market%20Entry%20Strategy%20Call" class="channel-action-card">
                 <div class="channel-info-left">
                   <div class="channel-icon-disc">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -3920,8 +4423,8 @@
                     </svg>
                   </div>
                   <div class="channel-text-body">
-                    <h4>Confidential Email Inquiries</h4>
-                    <p>isaacagyakoomson@yahoo.com</p>
+                    <h4>Official Desk Emails</h4>
+                    <p>isaacagyakoomson@kiastartupconsult.com &nbsp;·&nbsp; info@kiastartupconsult.com</p>
                   </div>
                 </div>
                 <div class="channel-arrow-right">→</div>
@@ -3938,7 +4441,7 @@
                     </svg>
                   </div>
                   <div class="channel-text-body">
-                    <h4>KIA-Start Up Consult Official Portal</h4>
+                    <h4>KIA–Start Up Consult Official Portal</h4>
                     <p>www.kiastartupconsult.com</p>
                   </div>
                 </div>
@@ -3948,52 +4451,95 @@
             </div>
           </div>
 
-          <!-- Advisory Request Dispatch Form -->
+          <!-- Qualification & Direct Calendar Booking Pane -->
           <div class="advisory-form-pane reveal-elem stagger-2">
-            <h3 style="font-family: var(--font-serif); font-size: 2rem; font-weight: 400; margin-bottom: 0.5rem; color: var(--text-white);">
-              Dispatch An <span class="gold-gradient-text">Advisory Brief</span>
+            <h3 style="font-family: var(--font-serif); font-size: 2rem; font-weight: 400; margin-bottom: 0.45rem; color: var(--text-white);">
+              Book Your <span class="gold-gradient-text">Strategy Call</span>
             </h3>
-            <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 2rem;">
-              Fill out this confidential brief. Isaac or his executive secretariat will respond within 24 hours.
+            <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1.5rem;">
+              Share a quick snapshot of your sector and timeline, or pick a slot directly on the calendar.
             </p>
 
-            <form id="consultForm" onsubmit="handleFormSubmit(event)">
-              <div class="form-group-field">
-                <label for="fullName">Your Name & Title</label>
-                <input type="text" id="fullName" placeholder="e.g. Dr. Kwesi Mensah, Investment Director" required>
-              </div>
+            <div class="booking-tabs" role="tablist" aria-label="Booking options">
+              <button type="button" class="booking-tab-btn active" role="tab" aria-selected="true" aria-controls="panel-qualify" id="tab-qualify">Qualify &amp; Request Call</button>
+              <button type="button" class="booking-tab-btn" role="tab" aria-selected="false" aria-controls="panel-calendar" id="tab-calendar">Pick a Calendar Slot</button>
+            </div>
 
-              <div class="form-group-field">
-                <label for="orgName">Organization / Institution</label>
-                <input type="text" id="orgName" placeholder="e.g. Pan-African Capital Syndicate / Global NGO" required>
-              </div>
+            <!-- Panel 1: Short Qualifying Lead Form -->
+            <div class="booking-tab-panel active" id="panel-qualify" role="tabpanel" aria-labelledby="tab-qualify">
+              <form id="consultForm" novalidate>
+                <div class="form-two-col">
+                  <div class="form-group-field">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="e.g. David Mensah" required autocomplete="name">
+                  </div>
+                  <div class="form-group-field">
+                    <label for="leadEmail">Email *</label>
+                    <input type="email" id="leadEmail" name="email" placeholder="name@company.com" required autocomplete="email">
+                  </div>
+                </div>
 
-              <div class="form-group-field">
-                <label for="inquiryType">Primary Collaboration Area</label>
-                <select id="inquiryType" required>
-                  <option value="" disabled selected>Select an engagement track</option>
-                  <option value="Keynote Speaking & Panel Moderation">Keynote Speaking & Global Summit Panel</option>
-                  <option value="SME Acceleration & Incubation Advisory">SME Acceleration & Incubation Program Design</option>
-                  <option value="AI Adoption Strategy for Enterprise">AI & Digital Transformation Strategy</option>
-                  <option value="Climate Finance & Green Urbanism">Climate Finance & Sustainable Urban Infrastructure</option>
-                  <option value="Multilateral Policy & Development Partnership">Multilateral Policy & Institutional Partnership</option>
-                  <option value="Other Confidential Inquiries">Other Confidential Strategic Matter</option>
-                </select>
-              </div>
+                <div class="form-two-col">
+                  <div class="form-group-field">
+                    <label for="leadPhone">WhatsApp / Phone (with country code)</label>
+                    <input type="tel" id="leadPhone" name="phone" placeholder="e.g. +44 7700 900000" autocomplete="tel">
+                  </div>
+                  <div class="form-group-field">
+                    <label for="leadTimeline">Target Timeline *</label>
+                    <select id="leadTimeline" name="timeline" required>
+                      <option value="" disabled selected>Select timeline</option>
+                      <option value="Immediate (0–30 days)">Immediate (0–30 days)</option>
+                      <option value="This Quarter (1–3 months)">This Quarter (1–3 months)</option>
+                      <option value="Next 3–6 months">Next 3–6 months</option>
+                      <option value="Researching">Researching</option>
+                    </select>
+                  </div>
+                </div>
 
-              <div class="form-group-field">
-                <label for="briefMessage">Context & Challenge Synopsis</label>
-                <textarea id="briefMessage" placeholder="Outline the core objective, timeline, and key stakeholders..." required></textarea>
-              </div>
+                <div class="form-group-field">
+                  <label for="leadSector">Sector / Business Activity *</label>
+                  <input type="text" id="leadSector" name="sector" placeholder="e.g. Fintech, Import/Export Trading, Real Estate, Healthcare" required>
+                </div>
 
-              <button type="submit" class="btn-gold-solid form-submit-cta" id="submitBtn">
-                <span>Transcribe Brief to WhatsApp / Email</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                  <line x1="22" y1="2" x2="11" y2="13"></line>
-                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                </svg>
-              </button>
-            </form>
+                <div class="form-group-field">
+                  <label for="briefMessage">Brief Message / Specific Need (optional)</label>
+                  <textarea id="briefMessage" name="message" placeholder="Tell us if you need Act 992 / ORC incorporation, GIPA (Act 1173) registration, GRA setup, sector permits, or regularization..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-gold-solid form-submit-cta" id="submitBtn">
+                  <span>Request My Strategy Call →</span>
+                </button>
+
+                <div class="lead-form-error" id="strategyError" role="alert" aria-live="polite"></div>
+              </form>
+
+              <div class="lead-confirmation-card" id="strategySuccess" role="status" aria-live="polite" style="margin-top: 1rem;">
+                <h4>Strategy call request received.</h4>
+                <p>Our Ghana (+233) &amp; UK (+44) desk has received your brief and will reply within 24 hours with next steps for your GIPA (Act 1173) &amp; licensing roadmap.</p>
+                <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+                  <a href="https://wa.me/233241332246?text=Hello%20Isaac%2C%20I%20just%20submitted%20a%20Strategy%20Call%20request%20on%20your%20website." target="_blank" rel="noopener noreferrer" class="btn-gold-solid" data-track="whatsapp_click" data-track-location="strategy_confirmation">
+                    <span>Message on WhatsApp →</span>
+                  </a>
+                  <a href="[INSERT_CALENDLY_OR_BOOKING_URL]" target="_blank" rel="noopener noreferrer" class="btn-gold-outline" data-track="booking_link_click" data-track-location="strategy_confirmation">
+                    <span>Open Calendar ↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Direct Calendar Embed / Link -->
+            <div class="booking-tab-panel" id="panel-calendar" role="tabpanel" aria-labelledby="tab-calendar">
+              <div class="calendar-embed-box" id="calendarEmbedContainer">
+                <h4>Direct Calendar Scheduling</h4>
+                <p>Choose a live time slot for your <strong>Zero-Guesswork Strategy Call</strong> covering Act 992, ORC, GIPA (Act 1173), GRA tax setup &amp; sector licensing.</p>
+                <a href="[INSERT_CALENDLY_OR_BOOKING_URL]" id="calendarDirectLink" target="_blank" rel="noopener noreferrer" class="btn-gold-solid" data-track="booking_link_click" data-track-location="calendar_tab">
+                  <span>Open Live Booking Calendar →</span>
+                </a>
+                <p style="margin-top: 1.25rem; margin-bottom: 0; font-size: 0.78rem; color: var(--text-dim);">
+                  Prefer instant messaging? <a href="https://wa.me/233241332246?text=Hello%20Isaac%2C%20I%20would%20like%20to%20book%20a%20Strategy%20Call%20for%20Ghana." target="_blank" rel="noopener noreferrer" style="color: var(--gold-200); text-decoration: underline;" data-track="whatsapp_click" data-track-location="calendar_tab">Chat directly on WhatsApp</a>.
+                </p>
+              </div>
+            </div>
           </div>
 
         </div>
@@ -4002,13 +4548,18 @@
 
   </main>
 
-  <!-- VIP Floating WhatsApp Direct Contact -->
-  <a href="https://wa.me/233241332246?text=Hello%20Isaac%2C%20I%20would%20like%20to%20connect%20with%20you%20regarding%20an%20executive%20opportunity." class="floating-vip-action" target="_blank" rel="noopener noreferrer" aria-label="Direct WhatsApp message">
-    <svg viewBox="0 0 24 24">
-      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.299.144.35.49 1.196.533 1.284.043.088.072.19.014.305-.058.115-.087.187-.173.289l-.26.307c-.087.086-.178.18-.076.354.101.174.449.741.964 1.2 1.018.908 1.341 1.026 1.529 1.12.188.094.298.079.409-.049.111-.128.476-.554.603-.744.127-.19.255-.16.43-.095.175.065 1.111.524 1.303.62.192.096.32.144.368.226.048.082.048.476-.096.881z"/>
-    </svg>
-    <span>Direct WhatsApp</span>
-  </a>
+  <!-- Sticky Bottom-Right Conversion CTA Stack -->
+  <div class="sticky-cta-stack" aria-label="Quick contact actions">
+    <a href="#book-call" class="sticky-call-btn" id="stickyCallBtn" data-track="booking_link_click" data-track-location="sticky_button">
+      <span>Book a Strategy Call</span>
+    </a>
+    <a href="https://wa.me/233241332246?text=Hello%20Isaac%2C%20I%20would%20like%20to%20connect%20regarding%20establishing%20a%20business%20in%20Ghana." class="floating-vip-action" target="_blank" rel="noopener noreferrer" aria-label="Direct WhatsApp message" data-track="whatsapp_click" data-track-location="floating_button">
+      <svg viewBox="0 0 24 24">
+        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.299.144.35.49 1.196.533 1.284.043.088.072.19.014.305-.058.115-.087.187-.173.289l-.26.307c-.087.086-.178.18-.076.354.101.174.449.741.964 1.2 1.018.908 1.341 1.026 1.529 1.12.188.094.298.079.409-.049.111-.128.476-.554.603-.744.127-.19.255-.16.43-.095.175.065 1.111.524 1.303.62.192.096.32.144.368.226.048.082.048.476-.096.881z"/>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
 
   <!-- Lightbox Modal for High-Resolution Photography -->
   <div class="lightbox-modal" id="lightboxModal">
@@ -4025,7 +4576,9 @@
         
         <div class="footer-brand-summary">
           <div class="brand-mark">
-            <div class="brand-monogram"><span>KIA</span></div>
+            <div class="brand-monogram">
+              <img src="assets/portrait-main.jpg" alt="Isaac Agya Koomson" width="42" height="42">
+            </div>
             <span>ISAAC AGYA KOOMSON</span>
           </div>
           <p>
@@ -4048,7 +4601,7 @@
         <div>
           <div class="footer-column-heading">Global Networks</div>
           <ul class="footer-links-list">
-            <li><a href="https://www.linkedin.com/in/isaac-agya-koomson/" target="_blank" rel="noopener noreferrer">LinkedIn (43K+ Community) ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/isaac-agya-koomson/" target="_blank" rel="noopener noreferrer">LinkedIn (44K+ Community) ↗</a></li>
             <li><a href="https://web.facebook.com/reel/1829323291321760" target="_blank" rel="noopener noreferrer">Facebook Reel Broadcast ↗</a></li>
             <li><a href="https://kiastartupconsult.com" target="_blank" rel="noopener noreferrer">KIA-Start Up Consult ↗</a></li>
             <li><a href="https://agrivora.vercel.app/" target="_blank" rel="noopener noreferrer">Agrivora (Space AgriTech) ↗</a></li>
@@ -4056,7 +4609,10 @@
             <li><a href="https://www.civitasestate.com/" target="_blank" rel="noopener noreferrer">Civitas Estate ↗</a></li>
             <li><a href="https://www.profohmed.org/" target="_blank" rel="noopener noreferrer">Professionals for Humanity ↗</a></li>
             <li><a href="assets/isaac-agya-koomson-resume.pdf" target="_blank" rel="noopener noreferrer">Download Curriculum Vitae ↗</a></li>
-            <li><a href="mailto:isaacagyakoomson@yahoo.com">Confidential Email Line ↗</a></li>
+            <li><a href="mailto:isaacagyakoomson@kiastartupconsult.com">isaacagyakoomson@kiastartupconsult.com ↗</a></li>
+            <li><a href="mailto:info@kiastartupconsult.com">info@kiastartupconsult.com ↗</a></li>
+            <li><a href="tel:+233241332246">+233 24 133 2246 (Ghana)</a></li>
+            <li><a href="tel:+447859215186">+44 7859 215186 (UK)</a></li>
           </ul>
         </div>
 
@@ -4248,25 +4804,230 @@
     }
     initDynamicCounters();
 
-    // 6. Interactive Contact Dispatcher Form
-    function handleFormSubmit(e) {
-      e.preventDefault();
-      const name = document.getElementById('fullName').value;
-      const org = document.getElementById('orgName').value;
-      const track = document.getElementById('inquiryType').value;
-      const notes = document.getElementById('briefMessage').value;
+    // 6. Conversion Configuration & Event Tracking
+    // Replace these placeholders with your live endpoints / booking URL
+    const KIA_CONFIG = {
+      CHECKLIST_FORM_ENDPOINT: '[INSERT_FORM_ENDPOINT / EMAIL_API]',
+      STRATEGY_CALL_ENDPOINT: '[INSERT_FORM_ENDPOINT / EMAIL_API]',
+      BOOKING_URL: '[INSERT_CALENDLY_OR_BOOKING_URL]',
+      WHATSAPP_NUMBER: '233241332246'
+    };
 
-      const formattedMsg = `*EXECUTIVE ADVISORY INQUIRY*%0A%0A*Client:* ${encodeURIComponent(name)}%0A*Organization:* ${encodeURIComponent(org)}%0A*Engagement Track:* ${encodeURIComponent(track)}%0A*Brief:* ${encodeURIComponent(notes)}`;
-      
-      const whatsappURL = `https://wa.me/233241332246?text=${formattedMsg}`;
-      
-      // Open in new tab
-      window.open(whatsappURL, '_blank');
-      
-      const submitBtn = document.getElementById('submitBtn');
-      submitBtn.innerHTML = `<span>Brief Dispatched to VIP WhatsApp ✓</span>`;
-      submitBtn.style.background = '#10b981';
-      submitBtn.style.color = '#fff';
+    function trackConversion(eventName, details = {}) {
+      const payload = {
+        event: eventName,
+        timestamp: new Date().toISOString(),
+        ...details
+      };
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push(payload);
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, details);
+      }
+      window.dispatchEvent(new CustomEvent('kia:conversion', { detail: payload }));
+    }
+
+    // Track WhatsApp & Booking Link Clicks
+    document.querySelectorAll('[data-track="whatsapp_click"], [data-track="booking_link_click"]').forEach(el => {
+      el.addEventListener('click', () => {
+        trackConversion(el.getAttribute('data-track'), {
+          location: el.getAttribute('data-track-location') || 'unknown',
+          href: el.getAttribute('href') || ''
+        });
+      });
+    });
+
+    // Sticky Bottom-Right "Book a Strategy Call" Reveal on Scroll
+    const stickyCallBtn = document.getElementById('stickyCallBtn');
+    if (stickyCallBtn) {
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 360) {
+          stickyCallBtn.classList.add('visible');
+        } else {
+          stickyCallBtn.classList.remove('visible');
+        }
+      }, { passive: true });
+    }
+
+    // Strategy Call Booking Tabs
+    const tabButtons = document.querySelectorAll('.booking-tab-btn');
+    const tabPanels = document.querySelectorAll('.booking-tab-panel');
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const targetId = btn.getAttribute('aria-controls');
+        tabButtons.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        tabPanels.forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        const targetPanel = document.getElementById(targetId);
+        if (targetPanel) targetPanel.classList.add('active');
+      });
+    });
+
+    // Shared validation & submit helper
+    function isValidEmail(val) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val.trim());
+    }
+
+    function clearInvalid(form) {
+      form.querySelectorAll('.field-invalid').forEach(el => {
+        el.classList.remove('field-invalid');
+        el.removeAttribute('aria-invalid');
+      });
+    }
+
+    function markInvalid(el) {
+      el.classList.add('field-invalid');
+      el.setAttribute('aria-invalid', 'true');
+    }
+
+    async function submitLeadPayload(endpoint, payload) {
+      // Allow clean preview UX while placeholder endpoint is not yet configured
+      if (!endpoint || endpoint.startsWith('[')) {
+        await new Promise(resolve => setTimeout(resolve, 450));
+        console.warn('[KIA Lead Flow] Replace placeholder endpoint with your live API URL:', endpoint, payload);
+        return { ok: true, simulated: true };
+      }
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) {
+        throw new Error(`Submission failed (HTTP ${res.status}). Please try again or reach us on WhatsApp.`);
+      }
+      return { ok: true, simulated: false };
+    }
+
+    // 6A. Lead Magnet Form: 2027 Foreigner's Ghana Business Setup Checklist
+    const checklistForm = document.getElementById('checklistForm');
+    if (checklistForm) {
+      checklistForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        clearInvalid(checklistForm);
+        const errorBox = document.getElementById('checklistError');
+        const successBox = document.getElementById('checklistSuccess');
+        const submitBtn = document.getElementById('checklistSubmitBtn');
+        errorBox.classList.remove('visible');
+        errorBox.textContent = '';
+
+        const nameEl = document.getElementById('clName');
+        const emailEl = document.getElementById('clEmail');
+        const countryEl = document.getElementById('clCountry');
+        const statusEl = document.getElementById('clStatus');
+
+        const errors = [];
+        if (!nameEl.value.trim()) { markInvalid(nameEl); errors.push('Full Name is required.'); }
+        if (!isValidEmail(emailEl.value)) { markInvalid(emailEl); errors.push('Please enter a valid work email.'); }
+        if (!countryEl.value.trim()) { markInvalid(countryEl); errors.push('Country / Location is required.'); }
+        if (!statusEl.value) { markInvalid(statusEl); errors.push('Please select your current business status.'); }
+
+        if (errors.length) {
+          errorBox.textContent = errors[0];
+          errorBox.classList.add('visible');
+          return;
+        }
+
+        const originalHTML = submitBtn.innerHTML;
+        submitBtn.classList.add('btn-loading');
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span>Sending checklist...</span>';
+
+        const payload = {
+          leadType: '2027_ghana_setup_checklist',
+          fullName: nameEl.value.trim(),
+          workEmail: emailEl.value.trim(),
+          country: countryEl.value.trim(),
+          businessStatus: statusEl.value,
+          source: window.location.href
+        };
+
+        try {
+          await submitLeadPayload(KIA_CONFIG.CHECKLIST_FORM_ENDPOINT, payload);
+          trackConversion('checklist_submit', {
+            country: payload.country,
+            business_status: payload.businessStatus
+          });
+          checklistForm.style.display = 'none';
+          successBox.classList.add('visible');
+        } catch (err) {
+          errorBox.textContent = err.message || 'Unable to send right now. Please email info@kiastartupconsult.com.';
+          errorBox.classList.add('visible');
+        } finally {
+          submitBtn.classList.remove('btn-loading');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalHTML;
+        }
+      });
+    }
+
+    // 6B. Strategy Call / Qualification Form
+    const consultForm = document.getElementById('consultForm');
+    if (consultForm) {
+      consultForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        clearInvalid(consultForm);
+        const errorBox = document.getElementById('strategyError');
+        const successBox = document.getElementById('strategySuccess');
+        const submitBtn = document.getElementById('submitBtn');
+        errorBox.classList.remove('visible');
+        errorBox.textContent = '';
+
+        const nameEl = document.getElementById('fullName');
+        const emailEl = document.getElementById('leadEmail');
+        const phoneEl = document.getElementById('leadPhone');
+        const sectorEl = document.getElementById('leadSector');
+        const timelineEl = document.getElementById('leadTimeline');
+        const messageEl = document.getElementById('briefMessage');
+
+        const errors = [];
+        if (!nameEl.value.trim()) { markInvalid(nameEl); errors.push('Full Name is required.'); }
+        if (!isValidEmail(emailEl.value)) { markInvalid(emailEl); errors.push('Please enter a valid email address.'); }
+        if (!sectorEl.value.trim()) { markInvalid(sectorEl); errors.push('Sector / Business Activity is required.'); }
+        if (!timelineEl.value) { markInvalid(timelineEl); errors.push('Please select your target timeline.'); }
+
+        if (errors.length) {
+          errorBox.textContent = errors[0];
+          errorBox.classList.add('visible');
+          return;
+        }
+
+        const originalHTML = submitBtn.innerHTML;
+        submitBtn.classList.add('btn-loading');
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span>Submitting request...</span>';
+
+        const payload = {
+          leadType: 'strategy_call_request',
+          fullName: nameEl.value.trim(),
+          email: emailEl.value.trim(),
+          phone: phoneEl.value.trim(),
+          sector: sectorEl.value.trim(),
+          timeline: timelineEl.value,
+          message: messageEl.value.trim(),
+          source: window.location.href
+        };
+
+        try {
+          await submitLeadPayload(KIA_CONFIG.STRATEGY_CALL_ENDPOINT, payload);
+          trackConversion('strategy_call_submit', {
+            sector: payload.sector,
+            timeline: payload.timeline
+          });
+          consultForm.style.display = 'none';
+          successBox.classList.add('visible');
+        } catch (err) {
+          errorBox.textContent = err.message || 'Unable to submit right now. Please message us on WhatsApp (+233 24 133 2246).';
+          errorBox.classList.add('visible');
+        } finally {
+          submitBtn.classList.remove('btn-loading');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalHTML;
+        }
+      });
     }
   </script>
 
