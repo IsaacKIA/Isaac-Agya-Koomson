@@ -6,15 +6,33 @@ Allow: /
 Disallow: /assets/*.bak
 Disallow: /*.bak
 
-# Google
+# Traditional Search Engines
 User-agent: Googlebot
 Allow: /
 Crawl-delay: 0
 
-# Bing
 User-agent: Bingbot
 Allow: /
 Crawl-delay: 1
+
+# AI Answer Engines & Search Crawlers (AEO / GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
 
 # Sitemap location
 Sitemap: https://isaac.kiastartupconsult.com/sitemap.xml
